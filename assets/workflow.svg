@@ -2,8 +2,8 @@
   <title id="title">Pull request and issue breakdown</title>
   <desc id="description">126 pull requests: 93 merged, 7 open, 26 closed unmerged. 64 issues filed: 62 closed and 2 open. 12 pull requests reviewed.</desc>
   <style>
-    text { font-family: monospace; fill: #f5f5f3; }
-    .meta { fill: #bdbdb7; }
+    text { font-family: monospace; fill: #f9f2e9; }
+    .meta { fill: #cabcac; }
     .fill { transform-box: fill-box; transform-origin: left center; animation: fill 900ms cubic-bezier(.2,.7,.25,1) both; }
     .issues { animation-delay: 140ms; }
     @keyframes fill { from { transform: scaleX(.04); } to { transform: scaleX(1); } }
@@ -13,19 +13,19 @@
     <clipPath id="prs"><rect x="25" y="71" width="850" height="18" rx="9"/></clipPath>
     <clipPath id="issues"><rect x="25" y="160" width="850" height="18" rx="9"/></clipPath>
   </defs>
-  <rect width="900" height="302" rx="15" fill="#151515"/>
+  <rect width="900" height="302" rx="15" fill="#1d1814"/>
   <text x="25" y="32" font-size="24" font-weight="bold">Pull requests and issues</text>
   <g>
-    <rect x="25" y="48" width="266" height="56" rx="8" fill="#242424"/>
-    <rect x="317" y="48" width="266" height="56" rx="8" fill="#242424"/>
-    <rect x="609" y="48" width="266" height="56" rx="8" fill="#242424"/>
+    <rect x="25" y="48" width="266" height="56" rx="8" fill="#302820"/>
+    <rect x="317" y="48" width="266" height="56" rx="8" fill="#302820"/>
+    <rect x="609" y="48" width="266" height="56" rx="8" fill="#302820"/>
     <text x="43" y="84" font-size="28" fill="#7ee787">93</text><text x="94" y="82" class="meta" font-size="16">PRs merged</text>
     <text x="335" y="84" font-size="28" fill="#e3b341">7</text><text x="373" y="82" class="meta" font-size="16">Open PRs</text>
     <text x="627" y="84" font-size="28" fill="#b0a9a9">12</text><text x="678" y="82" class="meta" font-size="16">PRs reviewed</text>
   </g>
   <g transform="translate(0 68)">
   <text x="25" y="62" font-size="17">126 pull requests</text>
-  <rect x="25" y="71" width="850" height="18" rx="9" fill="#2a2a2a"/>
+  <rect x="25" y="71" width="850" height="18" rx="9" fill="#342c24"/>
   <g clip-path="url(#prs)">
     <g class="fill">
       <path fill="#7ee787" d="M25 71h627.38v18H25z"/>
@@ -34,9 +34,9 @@
     </g>
   </g>
   <text x="25" y="113" font-size="16"><tspan fill="#7ee787">●</tspan> 93 merged<tspan dx="40" fill="#e3b341">●</tspan> 7 open<tspan dx="40" fill="#b0a9a9">●</tspan> 26 closed unmerged</text>
-  <path d="M25 128h850" stroke="#393939"/>
+  <path d="M25 128h850" stroke="#493f35"/>
   <text x="25" y="151" font-size="17">64 issues filed</text>
-  <rect x="25" y="160" width="850" height="18" rx="9" fill="#2a2a2a"/>
+  <rect x="25" y="160" width="850" height="18" rx="9" fill="#342c24"/>
   <g clip-path="url(#issues)">
     <g class="fill issues">
       <path fill="#7ee787" d="M25 160h823.44v18H25z"/>
