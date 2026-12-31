@@ -14,7 +14,11 @@ h1{font-size:clamp(2rem,6vw,3.75rem);letter-spacing:-.04em;margin:.35em 0 .2em;l
 p{line-height:1.55;color:#b7c7da}
 section{border:1px solid #294059;border-radius:16px;background:#0e1828;padding:clamp(14px,3vw,28px);margin-top:25px}
 .controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-select{background:#14263b;color:#eef5ff;padding:9px;border:1px solid #527394;border-radius:8px;font:inherit}
+select,input,button{background:#14263b;color:#eef5ff;padding:9px;border:1px solid #527394;border-radius:8px;font:inherit}
+.dates{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-top:14px}
+.dates label{display:grid;gap:5px}
+.tooltip-bg{fill:#13273c;stroke:#527394}
+.tooltip-text{fill:#eef5ff;font-size:13px}
 .output{min-height:4rem}
 .chart{overflow:auto;padding:5px 4px 14px}
 svg{display:block}
@@ -31,9 +35,11 @@ svg{display:block}
 <main>
 <a href="https://github.com/MAYANKSHARMA01010">← GitHub profile</a>
 <h1>Contribution explorer</h1>
-<p>Explore weekly public contributions, or select a month to see daily totals. Hover or tap a point for its count. Use the left and right arrow keys to move between points.</p>
+<p>Choose any date range in the snapshot. Hover, tap, or use the left and right arrow keys to see the exact contribution count for a point.</p>
 <section aria-label="Contribution graph">
-<div class="controls"><label for="month">Time span</label><select id="month"><option value="all">Full snapshot · weekly</option></select></div>
+<div class="controls"><label for="month">Time span</label><select id="month"><option value="all">Full snapshot</option></select>
+<label for="resolution">Group by</label><select id="resolution"><option value="weekly">Week</option><option value="daily">Day</option></select></div>
+<form id="dates" class="dates"><label for="from">Start date<input type="date" id="from" required></label><label for="to">End date<input type="date" id="to" required></label><button type="submit">Apply dates</button></form>
 <p id="selected" class="output" aria-live="polite">Loading GitHub activity…</p>
 <div class="chart"><svg id="graph" role="group" aria-label="Interactive contribution line chart"></svg></div>
 </section>

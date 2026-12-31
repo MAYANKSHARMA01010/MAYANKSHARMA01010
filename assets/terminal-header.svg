@@ -3,17 +3,24 @@
   <style>
     .cursor { animation: pulse 1.6s ease-in-out 4; }
     @keyframes pulse { 50% { opacity: .25; } }
-    .role { opacity: 0; animation: role 14s linear infinite; }
-    .first { animation-delay: 0s; }
-    .second { animation-delay: 3.5s; }
-    .third { animation-delay: 7s; }
-    .fourth { animation-delay: 10.5s; }
-    @keyframes role { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    .mask { width: 0; animation: type-erase 16s infinite; }
+    @keyframes type-erase {
+      0% { width: 0; animation-timing-function: steps(var(--chars), end); }
+      8% { width: var(--span); }
+      17% { width: var(--span); animation-timing-function: steps(var(--chars), end); }
+      24%, 100% { width: 0; }
+    }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .role { animation: none; }
-      .first { opacity: 1; }
+      .cursor, .mask { animation: none; }
+      .first { width: var(--span); }
     }
   </style>
+  <defs>
+    <clipPath id="type-first"><rect class="mask first" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:0s"/></clipPath>
+    <clipPath id="type-second"><rect class="mask second" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:4s"/></clipPath>
+    <clipPath id="type-third"><rect class="mask third" x="34" y="137" width="0" height="34" style="--chars:26;--span:344.50px;animation-delay:8s"/></clipPath>
+    <clipPath id="type-fourth"><rect class="mask fourth" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:12s"/></clipPath>
+  </defs>
   <rect width="900" height="196" rx="15" fill="#080e18"/>
   <path d="M1 42h898" stroke="#233647"/>
   <circle cx="25" cy="21" r="4.5" fill="#f59da0"/>
@@ -25,10 +32,10 @@
     <text x="33" y="124" fill="#eef5ff" font-size="38" font-weight="bold">Mayank Sharma</text>
     <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#79e2c3"/>
     <g font-size="22" fill="#79e2c3">
-      <text class="role first" x="34" y="163">Full-stack developer</text>
-      <text class="role second" x="34" y="163">Applied AI developer</text>
-      <text class="role third" x="34" y="163">Cloud and DevOps developer</text>
-      <text class="role fourth" x="34" y="163">Automation developer</text>
+      <text clip-path="url(#type-first)" x="34" y="163">Full-stack developer</text>
+      <text clip-path="url(#type-second)" x="34" y="163">Applied AI developer</text>
+      <text clip-path="url(#type-third)" x="34" y="163">Cloud and DevOps developer</text>
+      <text clip-path="url(#type-fourth)" x="34" y="163">Automation developer</text>
     </g>
   </g>
 </svg>
