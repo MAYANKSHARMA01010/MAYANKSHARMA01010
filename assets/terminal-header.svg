@@ -1,11 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-labelledby="title">
   <title id="title">Mayank Sharma — Full-stack engineering, cloud, automation, and applied AI</title>
   <style>
     .cursor { animation: pulse 1.6s ease-in-out 4; }
     @keyframes pulse { 50% { opacity: .25; } }
-    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    .role { opacity: 0; animation: role 14s linear infinite; }
+    .first { animation-delay: 0s; }
+    .second { animation-delay: 3.5s; }
+    .third { animation-delay: 7s; }
+    .fourth { animation-delay: 10.5s; }
+    @keyframes role { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .role { animation: none; }
+      .first { opacity: 1; }
+    }
   </style>
-  <rect width="900" height="180" rx="15" fill="#080e18"/>
+  <rect width="900" height="196" rx="15" fill="#080e18"/>
   <path d="M1 42h898" stroke="#233647"/>
   <circle cx="25" cy="21" r="4.5" fill="#f59da0"/>
   <circle cx="43" cy="21" r="4.5" fill="#f5cb87"/>
@@ -15,6 +24,11 @@
     <text x="33" y="79" fill="#79e2c3" font-size="16">$ whoami</text>
     <text x="33" y="124" fill="#eef5ff" font-size="38" font-weight="bold">Mayank Sharma</text>
     <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#79e2c3"/>
-    <text x="34" y="153" fill="#9eb1c9" font-size="15">Full stack • Cloud infrastructure • Automation • Applied AI</text>
+    <g font-size="22" fill="#79e2c3">
+      <text class="role first" x="34" y="163">Full-stack developer</text>
+      <text class="role second" x="34" y="163">Applied AI developer</text>
+      <text class="role third" x="34" y="163">Cloud and DevOps developer</text>
+      <text class="role fourth" x="34" y="163">Automation developer</text>
+    </g>
   </g>
 </svg>

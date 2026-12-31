@@ -18,10 +18,12 @@ select{background:#14263b;color:#eef5ff;padding:9px;border:1px solid #527394;bor
 .output{min-height:4rem}
 .chart{overflow:auto;padding:5px 4px 14px}
 svg{display:block}
-.tile{cursor:pointer;outline:none}
-.tile:hover,.tile:focus-visible,.active{stroke:#f7fbff;stroke-width:2}
-.legend{display:flex;gap:6px;align-items:center;color:#b7c7da;font-size:.875rem}
-.swatch{width:13px;height:13px;border-radius:3px}
+.trend{fill:none;stroke:#79e2c3;stroke-width:2.5;stroke-linejoin:round}
+.gridline{stroke:#2b3b52}
+.axis{fill:#b7c7da;font-size:12px}
+.point{cursor:pointer;outline:none}
+.point circle{fill:#79e2c3;stroke:#0e1828;stroke-width:1.5}
+.point:hover circle,.point:focus-visible circle,.point.active circle{r:6;fill:#eef5ff;stroke:#79e2c3;stroke-width:2}
 </style>
 <script src="graph.js" defer></script>
 </head>
@@ -29,12 +31,11 @@ svg{display:block}
 <main>
 <a href="https://github.com/MAYANKSHARMA01010">← GitHub profile</a>
 <h1>Contribution explorer</h1>
-<p>Choose a month or select a square to see a day’s public GitHub activity. Use the arrow keys to move between dates.</p>
+<p>Explore weekly public contributions, or select a month to see daily totals. Hover or tap a point for its count. Use the left and right arrow keys to move between points.</p>
 <section aria-label="Contribution graph">
-<div class="controls"><label for="month">Time span</label><select id="month"><option value="all">Full snapshot</option></select></div>
+<div class="controls"><label for="month">Time span</label><select id="month"><option value="all">Full snapshot · weekly</option></select></div>
 <p id="selected" class="output" aria-live="polite">Loading GitHub activity…</p>
-<div class="chart"><svg id="graph" role="group" aria-label="Select a date in the contribution calendar"></svg></div>
-<div id="legend" class="legend"><span>Less</span></div>
+<div class="chart"><svg id="graph" role="group" aria-label="Interactive contribution line chart"></svg></div>
 </section>
 <p id="source"><a href="https://github.com/MAYANKSHARMA01010">View current activity on GitHub</a></p>
 <noscript><p>JavaScript is needed to explore individual dates. The current calendar is available on GitHub.</p></noscript>
