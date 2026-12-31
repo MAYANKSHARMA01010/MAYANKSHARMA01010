@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img" aria-labelledby="title description">
   <title id="title">Pull request and issue breakdown</title>
   <desc id="description">126 pull requests: 93 merged, 7 open, 26 closed unmerged. 64 issues filed: 62 closed and 2 open. 12 pull requests reviewed.</desc>
   <style>
@@ -13,9 +13,17 @@
     <clipPath id="prs"><rect x="25" y="71" width="850" height="18" rx="9"/></clipPath>
     <clipPath id="issues"><rect x="25" y="160" width="850" height="18" rx="9"/></clipPath>
   </defs>
-  <rect width="900" height="234" rx="15" fill="#080e18"/>
+  <rect width="900" height="302" rx="15" fill="#080e18"/>
   <text x="25" y="32" font-size="24" font-weight="bold">Pull requests and issues</text>
-  <text x="875" y="31" text-anchor="end" class="meta" font-size="15">12 PRs reviewed</text>
+  <g>
+    <rect x="25" y="48" width="266" height="56" rx="8" fill="#13253a"/>
+    <rect x="317" y="48" width="266" height="56" rx="8" fill="#13253a"/>
+    <rect x="609" y="48" width="266" height="56" rx="8" fill="#13253a"/>
+    <text x="43" y="84" font-size="28" fill="#79e2c3">93</text><text x="94" y="82" class="meta" font-size="16">PRs merged</text>
+    <text x="335" y="84" font-size="28" fill="#8cb5ff">7</text><text x="373" y="82" class="meta" font-size="16">Open PRs</text>
+    <text x="627" y="84" font-size="28" fill="#bca4df">12</text><text x="678" y="82" class="meta" font-size="16">PRs reviewed</text>
+  </g>
+  <g transform="translate(0 68)">
   <text x="25" y="62" font-size="17">126 pull requests</text>
   <rect x="25" y="71" width="850" height="18" rx="9" fill="#17263a"/>
   <g clip-path="url(#prs)">
@@ -37,4 +45,5 @@
   </g>
   <text x="25" y="203" font-size="16"><tspan fill="#79e2c3">●</tspan> 62 closed<tspan dx="40" fill="#8cb5ff">●</tspan> 2 open</text>
   <text x="875" y="203" text-anchor="end" class="meta" font-size="14">Dec 31, 2026 snapshot</text>
+  </g>
 </svg>
