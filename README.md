@@ -2,7 +2,7 @@
 
 I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton School of Technology and Rishihood University. I build full-stack products, applied ML systems, and tools for developers.
 
-[Portfolio](https://mayank-sharma-personal-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mayanksharma3369/) · [Public project directory](PROJECTS.md)
+[Portfolio](https://mayank-sharma-personal-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mayanksharma3369/) · [37 projects](PROJECTS.md) · [GitHub activity](#github-activity) · [Coding platforms](#coding-platforms)
 
 <img align="left" src="assets/hologram.gif" width="244" alt="Animated terminal hologram of a fictional placeholder portrait">
 
@@ -19,6 +19,53 @@ Community Open source + LFX
 [View still portrait](assets/portrait.webp) · Fictional placeholder
 
 <br clear="all">
+
+## GitHub activity
+
+[![Public GitHub contribution activity](assets/activity.svg)](https://github.com/MAYANKSHARMA01010#js-contribution-activity)
+
+**75 public source repositories** · **27 followers**
+
+| GitHub work | Public count |
+| --- | ---: |
+| [Open pull requests](https://github.com/search?q=is%3Apr+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 7 |
+| [Merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 93 |
+| [Closed without merge](https://github.com/search?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 26 |
+| [Open issues filed](https://github.com/search?q=is%3Aissue+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&type=issues) | 2 |
+| [Closed issues filed](https://github.com/search?q=is%3Aissue+is%3Aclosed+author%3AMAYANKSHARMA01010+is%3Apublic&type=issues) | 62 |
+| [Open issues assigned](https://github.com/search?q=is%3Aissue+is%3Aopen+assignee%3AMAYANKSHARMA01010+is%3Apublic&type=issues) | 7 |
+| [Pull requests reviewed](https://github.com/search?q=is%3Apr+reviewed-by%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 12 |
+| [Open review requests](https://github.com/search?q=is%3Apr+is%3Aopen+review-requested%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 0 |
+
+Counts are a December 31, 2026 snapshot. Each row opens the current GitHub results.
+
+[Repositories](https://github.com/MAYANKSHARMA01010?tab=repositories)
+
+<details>
+<summary>Recent pull requests and issues</summary>
+
+| Status at snapshot | Direct link |
+| --- | --- |
+| Open PR | [JupyterLab · Show extension companion compatibility](https://github.com/jupyterlab/jupyterlab/pull/20694) |
+| Open PR | [Meshery · Fix sidebar navigation](https://github.com/layer5io/layer5/pull/8026) |
+| Draft PR | [Layer5 Docs · API tokens and sessions explainer](https://github.com/layer5io/docs/pull/1457) |
+| Merged PR | [JupyterLab · Merged contribution](https://github.com/jupyterlab/jupyterlab/pull/20603) |
+| Open issue | [Sistent · ActionButton dropdown alignment](https://github.com/layer5io/sistent/issues/1809) |
+| Closed issue | [Kanvas · GIF loading on the Visualize page](https://github.com/layer5io/layer5/issues/9018) |
+
+</details>
+
+## Coding platforms
+
+| Platform | Account and status |
+| --- | --- |
+| [CodeChef](https://www.codechef.com/users/tiku_badmosh) | `tiku_badmosh` · 501 problems solved · rating 1338 |
+| [Codeforces](https://codeforces.com/profile/tiku_badmosh) | `tiku_badmosh` · rating 916 · peak 972 · [submissions](https://codeforces.com/submissions/tiku_badmosh) |
+| [LeetCode](https://leetcode.com/u/2Qd84hR3lZ/) | Profile linked from my résumé · [submitted platform feedback](https://github.com/LeetCode-Feedback/LeetCode-Feedback/issues/39682) |
+| [HackerRank](https://www.hackerrank.com/profile/sharmamayank0101) | `sharmamayank0101` · badges and certificates on profile |
+| [HackerEarth](https://www.hackerearth.com/@sharmamayank01010/) | `sharmamayank01010` · developer profile |
+
+CodeChef and Codeforces figures were checked on December 31, 2026. Open each platform for current activity.
 
 ## Featured projects
 
@@ -57,13 +104,3 @@ Community Open source + LFX
 - **Plugseal Innovation Services** · Software developer intern working on React, REST APIs, e-commerce workflows, and third-party integrations.
 - **Newton School of Technology × Rishihood University** · B.Tech in Artificial Intelligence, 2024–2028.
 - **WorldQuant BRAIN** · Research consultant and Challenge Gold, October 2026.
-
-## GitHub activity
-
-[![Public GitHub contribution activity snapshot](assets/activity.svg)](https://github.com/MAYANKSHARMA01010)
-
-**75 public source repositories** · **27 followers** · Snapshot updated 2026-12-31.
-
-## Profile layouts
-
-[Terminal](variants/terminal.md) · [Portfolio layout](variants/portfolio.md) · [Activity dashboard](variants/dashboard.md)
