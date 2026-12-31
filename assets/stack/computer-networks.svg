@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><title>computer networks</title><rect x=".5" y=".5" width="39" height="39" rx="9" fill="#28211c" stroke="#53473d"/><text x="20" y="25" text-anchor="middle" fill="#eee4d8" font-size="12" font-family="monospace" font-weight="bold">CN</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><title>computer networks</title><rect x=".5" y=".5" width="39" height="39" rx="9" fill="#f4efe7" stroke="#c7bbaa"/><svg xmlns="http://www.w3.org/2000/svg" class="lucide lucide-network" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B6A62" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" x="7" y="7" preserveAspectRatio="xMidYMid meet">
+  <rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" />
+</svg></svg>

@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><title>model evaluation</title><rect x=".5" y=".5" width="39" height="39" rx="9" fill="#28211c" stroke="#53473d"/><text x="20" y="25" text-anchor="middle" fill="#eee4d8" font-size="12" font-family="monospace" font-weight="bold">ME</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><title>model evaluation</title><rect x=".5" y=".5" width="39" height="39" rx="9" fill="#f4efe7" stroke="#c7bbaa"/><svg xmlns="http://www.w3.org/2000/svg" class="lucide lucide-chart-no-axes-combined" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3B6D31" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" x="7" y="7" preserveAspectRatio="xMidYMid meet">
+  <path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" />
+</svg></svg>
