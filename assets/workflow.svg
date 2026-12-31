@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-labelledby="title description">
+  <title id="title">Pull request and issue breakdown</title>
+  <desc id="description">126 pull requests: 93 merged, 7 open, 26 closed unmerged. 64 issues filed: 62 closed and 2 open. 12 pull requests reviewed.</desc>
+  <style>
+    text { font-family: monospace; fill: #eef5ff; }
+    .meta { fill: #afbdd1; }
+    .fill { transform-box: fill-box; transform-origin: left center; animation: fill 900ms cubic-bezier(.2,.7,.25,1) both; }
+    .issues { animation-delay: 140ms; }
+    @keyframes fill { from { transform: scaleX(.04); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .fill { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="prs"><rect x="25" y="71" width="850" height="18" rx="9"/></clipPath>
+    <clipPath id="issues"><rect x="25" y="160" width="850" height="18" rx="9"/></clipPath>
+  </defs>
+  <rect width="900" height="234" rx="15" fill="#080e18"/>
+  <text x="25" y="32" font-size="24" font-weight="bold">Pull requests and issues</text>
+  <text x="875" y="31" text-anchor="end" class="meta" font-size="15">12 PRs reviewed</text>
+  <text x="25" y="62" font-size="17">126 pull requests</text>
+  <rect x="25" y="71" width="850" height="18" rx="9" fill="#17263a"/>
+  <g clip-path="url(#prs)">
+    <g class="fill">
+      <path fill="#79e2c3" d="M25 71h627.38v18H25z"/>
+      <path fill="#8cb5ff" d="M652.38 71h47.22v18h-47.22z"/>
+      <path fill="#bca4df" d="M699.6 71H875v18H699.6z"/>
+    </g>
+  </g>
+  <text x="25" y="113" font-size="16"><tspan fill="#79e2c3">●</tspan> 93 merged<tspan dx="40" fill="#8cb5ff">●</tspan> 7 open<tspan dx="40" fill="#bca4df">●</tspan> 26 closed unmerged</text>
+  <path d="M25 128h850" stroke="#233647"/>
+  <text x="25" y="151" font-size="17">64 issues filed</text>
+  <rect x="25" y="160" width="850" height="18" rx="9" fill="#17263a"/>
+  <g clip-path="url(#issues)">
+    <g class="fill issues">
+      <path fill="#79e2c3" d="M25 160h823.44v18H25z"/>
+      <path fill="#8cb5ff" d="M848.44 160H875v18h-26.56z"/>
+    </g>
+  </g>
+  <text x="25" y="203" font-size="16"><tspan fill="#79e2c3">●</tspan> 62 closed<tspan dx="40" fill="#8cb5ff">●</tspan> 2 open</text>
+  <text x="875" y="203" text-anchor="end" class="meta" font-size="14">Dec 31, 2026 snapshot</text>
+</svg>

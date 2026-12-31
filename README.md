@@ -26,6 +26,8 @@ Community Open source + LFX
 
 **75 public source repositories** · **27 followers**
 
+![Pull request and issue breakdown: 93 merged PRs, 7 open PRs, 26 closed unmerged PRs, 62 closed issues, 2 open issues, and 12 PRs reviewed](assets/workflow.svg)
+
 | GitHub work | Public count |
 | --- | ---: |
 | [Open pull requests](https://github.com/search?q=is%3Apr+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&type=pullrequests) | 7 |
@@ -56,6 +58,8 @@ Counts are a December 31, 2026 snapshot. Each row opens the current GitHub resul
 </details>
 
 ## Coding platforms
+
+![Coding snapshot: CodeChef 501 solved and 1338 rating. Codeforces 916 rating and 972 peak.](assets/coding.svg)
 
 | Platform | Account and status |
 | --- | --- |
