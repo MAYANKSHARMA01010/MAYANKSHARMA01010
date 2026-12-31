@@ -21,17 +21,17 @@
     <clipPath id="type-third"><rect class="mask third" x="34" y="137" width="0" height="34" style="--chars:26;--span:344.50px;animation-delay:8s"/></clipPath>
     <clipPath id="type-fourth"><rect class="mask fourth" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:12s"/></clipPath>
   </defs>
-  <rect width="900" height="196" rx="15" fill="#080e18"/>
-  <path d="M1 42h898" stroke="#233647"/>
+  <rect width="900" height="196" rx="15" fill="#151515"/>
+  <path d="M1 42h898" stroke="#393939"/>
   <circle cx="25" cy="21" r="4.5" fill="#f59da0"/>
   <circle cx="43" cy="21" r="4.5" fill="#f5cb87"/>
-  <circle cx="61" cy="21" r="4.5" fill="#79e2c3"/>
+  <circle cx="61" cy="21" r="4.5" fill="#7ee787"/>
   <g font-family="monospace">
-    <text x="83" y="26" fill="#9eb1c9" font-size="13">mayank@github</text>
-    <text x="33" y="79" fill="#79e2c3" font-size="16">$ whoami</text>
-    <text x="33" y="124" fill="#eef5ff" font-size="38" font-weight="bold">Mayank Sharma</text>
-    <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#79e2c3"/>
-    <g font-size="22" fill="#79e2c3">
+    <text x="83" y="26" fill="#b0b0ab" font-size="13">mayank@github</text>
+    <text x="33" y="79" fill="#7ee787" font-size="16">$ whoami</text>
+    <text x="33" y="124" fill="#f5f5f3" font-size="38" font-weight="bold">Mayank Sharma</text>
+    <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#7ee787"/>
+    <g font-size="22" fill="#7ee787">
       <text clip-path="url(#type-first)" x="34" y="163">Full-stack developer</text>
       <text clip-path="url(#type-second)" x="34" y="163">Applied AI developer</text>
       <text clip-path="url(#type-third)" x="34" y="163">Cloud and DevOps developer</text>
