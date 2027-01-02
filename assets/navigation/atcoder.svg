@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="93" height="34" viewBox="0 0 93 34"><title>AtCoder</title><rect x=".5" y=".5" width="92" height="33" rx="8" fill="#202020" stroke="#414141"/><g font-family="monospace" font-size="13" font-weight="bold"><text x="11" y="22" fill="#f0d071">↗</text><text x="29" y="22" fill="#ededed">AtCoder</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="34" viewBox="0 0 93 34"><title>AtCoder</title><rect x=".5" y=".5" width="92" height="33" rx="8" fill="none" stroke="#6b6b6b"/><g font-family="monospace" font-size="13" font-weight="bold"><text x="11" y="22" fill="#f0d071">↗</text><text x="29" y="22" fill="#ededed">AtCoder</text></g><style>
+@media (prefers-color-scheme: light) {
+  text[fill="#f5f5f5"], text[fill="#ededed"], text[fill="#e5e5e5"], g[fill="#e5e5e5"] { fill: #202020; }
+  text[fill="#bdbdbd"], text[fill="#b0b0b0"], text[fill="#d4d4d4"], text[fill="#d4d4d0"], .meta { fill: #525252; }
+}
+</style></svg>

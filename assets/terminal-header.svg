@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="title">
   <title id="title">Mayank Sharma — Full-stack engineering, cloud, automation, applied AI, and open source</title>
   <style>
     .cursor { animation: pulse 1.6s ease-in-out 4; }
@@ -16,14 +16,14 @@
     }
   </style>
   <defs>
-    <clipPath id="type-first"><rect class="mask first" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:0s"/></clipPath>
-    <clipPath id="type-second"><rect class="mask second" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:4s"/></clipPath>
-    <clipPath id="type-third"><rect class="mask third" x="34" y="137" width="0" height="34" style="--chars:26;--span:344.50px;animation-delay:8s"/></clipPath>
-    <clipPath id="type-fourth"><rect class="mask fourth" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:12s"/></clipPath>
-    <clipPath id="type-fifth"><rect class="mask fifth" x="34" y="137" width="0" height="34" style="--chars:21;--span:278.25px;animation-delay:16s"/></clipPath>
+    <clipPath id="type-first"><rect class="mask first" x="376" y="93" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:0s"/></clipPath>
+    <clipPath id="type-second"><rect class="mask second" x="376" y="93" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:4s"/></clipPath>
+    <clipPath id="type-third"><rect class="mask third" x="376" y="93" width="0" height="34" style="--chars:26;--span:344.50px;animation-delay:8s"/></clipPath>
+    <clipPath id="type-fourth"><rect class="mask fourth" x="376" y="93" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:12s"/></clipPath>
+    <clipPath id="type-fifth"><rect class="mask fifth" x="376" y="93" width="0" height="34" style="--chars:21;--span:278.25px;animation-delay:16s"/></clipPath>
   </defs>
-  <rect width="900" height="196" rx="15" fill="#151515"/>
-  <path d="M1 42h898" stroke="#393939"/>
+  <rect width="900" height="156" rx="15" fill="none" stroke="#6b6b6b"/>
+  <path d="M1 42h898" stroke="#6b6b6b"/>
   <circle cx="25" cy="21" r="4.5" fill="#b0b0b0"/>
   <circle cx="43" cy="21" r="4.5" fill="#b0b0b0"/>
   <circle cx="61" cy="21" r="4.5" fill="#e5e5e5"/>
@@ -31,13 +31,18 @@
     <text x="83" y="26" fill="#b0b0b0" font-size="13">mayank@github</text>
     <text x="33" y="79" fill="#e5e5e5" font-size="16">$ whoami</text>
     <text x="33" y="124" fill="#f5f5f5" font-size="38" font-weight="bold">Mayank Sharma</text>
-    <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#e5e5e5"/>
+    <text class="cursor" x="344" y="124" fill="#b0b0b0" font-size="24">/</text>
     <g font-size="22" fill="#e5e5e5">
-      <text clip-path="url(#type-first)" x="34" y="163">Full-stack developer</text>
-      <text clip-path="url(#type-second)" x="34" y="163">Applied AI developer</text>
-      <text clip-path="url(#type-third)" x="34" y="163">Cloud and DevOps developer</text>
-      <text clip-path="url(#type-fourth)" x="34" y="163">Automation developer</text>
-      <text clip-path="url(#type-fifth)" x="34" y="163">Open-source developer</text>
+      <text clip-path="url(#type-first)" x="376" y="124">Full-stack developer</text>
+      <text clip-path="url(#type-second)" x="376" y="124">Applied AI developer</text>
+      <text clip-path="url(#type-third)" x="376" y="124">Cloud and DevOps developer</text>
+      <text clip-path="url(#type-fourth)" x="376" y="124">Automation developer</text>
+      <text clip-path="url(#type-fifth)" x="376" y="124">Open-source developer</text>
     </g>
   </g>
-</svg>
+<style>
+@media (prefers-color-scheme: light) {
+  text[fill="#f5f5f5"], text[fill="#ededed"], text[fill="#e5e5e5"], g[fill="#e5e5e5"] { fill: #202020; }
+  text[fill="#bdbdbd"], text[fill="#b0b0b0"], text[fill="#d4d4d4"], text[fill="#d4d4d0"], .meta { fill: #525252; }
+}
+</style></svg>

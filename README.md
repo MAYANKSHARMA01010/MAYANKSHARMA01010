@@ -1,27 +1,27 @@
-![Mayank Sharma — full stack, cloud infrastructure, automation, applied AI, and open source](assets/terminal-header.svg?v=animated-roles)
+![Mayank Sharma — full stack, cloud infrastructure, automation, applied AI, and open source](assets/terminal-header.svg?v=inline-outline)
 
 I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton School of Technology and Rishihood University. I build full-stack products, deploy cloud infrastructure, automate workflows, and develop applied ML systems.
 
-[![Portfolio](assets/navigation/portfolio.svg?v=neutral-theme)](https://mayank-sharma-personal-portfolio.vercel.app/) [![LinkedIn](assets/navigation/linkedin.svg?v=neutral-theme)](https://www.linkedin.com/in/mayanksharma3369/) [![Projects](assets/navigation/projects.svg?v=neutral-theme)](PROJECTS.md) [![GitHub activity](assets/navigation/github.svg?v=neutral-theme)](#github-activity) [![Coding platforms](assets/navigation/coding.svg?v=neutral-theme)](#coding-platforms)
+[![Portfolio](assets/navigation/portfolio.svg?v=inline-outline)](https://mayank-sharma-personal-portfolio.vercel.app/) [![LinkedIn](assets/navigation/linkedin.svg?v=inline-outline)](https://www.linkedin.com/in/mayanksharma3369/) [![Projects](assets/navigation/projects.svg?v=inline-outline)](PROJECTS.md) [![GitHub activity](assets/navigation/github.svg?v=inline-outline)](#github-activity) [![Coding platforms](assets/navigation/coding.svg?v=inline-outline)](#coding-platforms)
 
 <p align="center">
 <img src="assets/hologram.gif?v=original-colors" width="246" alt="Animated terminal portrait illustration">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="assets/terminal-profile.svg?v=neutral-theme" width="452" alt="Engineering focus: full-stack products, cloud infrastructure, CI/CD, automation, AI, and open source">
+<img src="assets/terminal-profile.svg?v=inline-outline" width="452" alt="Engineering focus: full-stack products, cloud infrastructure, CI/CD, automation, AI, and open source">
 </p>
 
 ## GitHub activity
 
-[![Weekly contribution line chart. Open the interactive chart](assets/activity-line.svg?v=neutral-theme)](https://mayanksharma01010.github.io/MAYANKSHARMA01010/)
+[![Weekly contribution line chart. Open the interactive chart](assets/activity-line.svg?v=inline-outline)](https://mayanksharma01010.github.io/MAYANKSHARMA01010/)
 
-![Pull request and issue breakdown: 93 merged PRs, 7 open PRs, 26 closed unmerged PRs, 62 closed issues, 2 open issues, and 12 PRs reviewed](assets/workflow.svg?v=neutral-theme)
+![Pull request and issue breakdown: 93 merged PRs, 7 open PRs, 26 closed unmerged PRs, 62 closed issues, 2 open issues, and 12 PRs reviewed](assets/workflow.svg?v=inline-outline)
 
 <p align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Open pull requests"><img src="assets/navigation/open-pull-requests.svg?v=neutral-theme" alt="Open pull requests" title="Open pull requests"></a>
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Merged pull requests"><img src="assets/navigation/merged-pull-requests.svg?v=neutral-theme" alt="Merged pull requests" title="Merged pull requests"></a>
-<a href="https://github.com/search?q=is%3Aissue+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=issues" title="Open issues filed"><img src="assets/navigation/open-issues-filed.svg?v=neutral-theme" alt="Open issues filed" title="Open issues filed"></a>
-<a href="https://github.com/search?q=is%3Apr+reviewed-by%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Pull requests reviewed"><img src="assets/navigation/pull-requests-reviewed.svg?v=neutral-theme" alt="Pull requests reviewed" title="Pull requests reviewed"></a>
-<a href="https://github.com/search?q=is%3Apr+is%3Aopen+review-requested%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Open review requests"><img src="assets/navigation/open-review-requests.svg?v=neutral-theme" alt="Open review requests" title="Open review requests"></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Open pull requests"><img src="assets/navigation/open-pull-requests.svg?v=inline-outline" alt="Open pull requests" title="Open pull requests"></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Merged pull requests"><img src="assets/navigation/merged-pull-requests.svg?v=inline-outline" alt="Merged pull requests" title="Merged pull requests"></a>
+<a href="https://github.com/search?q=is%3Aissue+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=issues" title="Open issues filed"><img src="assets/navigation/open-issues-filed.svg?v=inline-outline" alt="Open issues filed" title="Open issues filed"></a>
+<a href="https://github.com/search?q=is%3Apr+reviewed-by%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Pull requests reviewed"><img src="assets/navigation/pull-requests-reviewed.svg?v=inline-outline" alt="Pull requests reviewed" title="Pull requests reviewed"></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Aopen+review-requested%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Open review requests"><img src="assets/navigation/open-review-requests.svg?v=inline-outline" alt="Open review requests" title="Open review requests"></a>
 </p>
 
 <details>
@@ -38,14 +38,14 @@ I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton
 
 ## Coding platforms
 
-[![LeetCode: 264 solved](assets/leetcode.svg?v=neutral-theme)](https://leetcode.com/u/2Qd84hR3lZ/)
-[![CodeChef: 501 solved](assets/codechef.svg?v=neutral-theme)](https://www.codechef.com/users/tiku_badmosh)
-[![Codeforces: 916 rating](assets/codeforces.svg?v=neutral-theme)](https://codeforces.com/profile/tiku_badmosh)
+[![LeetCode: 264 solved](assets/leetcode.svg?v=inline-outline)](https://leetcode.com/u/2Qd84hR3lZ/)
+[![CodeChef: 501 solved](assets/codechef.svg?v=inline-outline)](https://www.codechef.com/users/tiku_badmosh)
+[![Codeforces: 916 rating](assets/codeforces.svg?v=inline-outline)](https://codeforces.com/profile/tiku_badmosh)
 
 <p align="center">
-<a href="https://www.hackerrank.com/profile/sharmamayank0101" title="HackerRank"><img src="assets/navigation/hackerrank.svg?v=neutral-theme" alt="HackerRank" title="HackerRank"></a>
-<a href="https://www.hackerearth.com/@sharmamayank01010/" title="HackerEarth"><img src="assets/navigation/hackerearth.svg?v=neutral-theme" alt="HackerEarth" title="HackerEarth"></a>
-<a href="https://atcoder.jp/users/tiku_badmosh" title="AtCoder"><img src="assets/navigation/atcoder.svg?v=neutral-theme" alt="AtCoder" title="AtCoder"></a>
+<a href="https://www.hackerrank.com/profile/sharmamayank0101" title="HackerRank"><img src="assets/navigation/hackerrank.svg?v=inline-outline" alt="HackerRank" title="HackerRank"></a>
+<a href="https://www.hackerearth.com/@sharmamayank01010/" title="HackerEarth"><img src="assets/navigation/hackerearth.svg?v=inline-outline" alt="HackerEarth" title="HackerEarth"></a>
+<a href="https://atcoder.jp/users/tiku_badmosh" title="AtCoder"><img src="assets/navigation/atcoder.svg?v=inline-outline" alt="AtCoder" title="AtCoder"></a>
 </p>
 
 ## Stack
