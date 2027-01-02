@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-labelledby="title">
-  <title id="title">Mayank Sharma — Full-stack engineering, cloud, automation, and applied AI</title>
+  <title id="title">Mayank Sharma — Full-stack engineering, cloud, automation, applied AI, and open source</title>
   <style>
     .cursor { animation: pulse 1.6s ease-in-out 4; }
     @keyframes pulse { 50% { opacity: .25; } }
-    .mask { width: 0; animation: type-erase 16s infinite; }
+    .mask { width: 0; animation: type-erase 20s infinite; }
     @keyframes type-erase {
       0% { width: 0; animation-timing-function: steps(var(--chars), end); }
-      8% { width: var(--span); }
-      17% { width: var(--span); animation-timing-function: steps(var(--chars), end); }
-      24%, 100% { width: 0; }
+      6.4% { width: var(--span); }
+      13.6% { width: var(--span); animation-timing-function: steps(var(--chars), end); }
+      19.2%, 100% { width: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
       .cursor, .mask { animation: none; }
@@ -20,6 +20,7 @@
     <clipPath id="type-second"><rect class="mask second" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:4s"/></clipPath>
     <clipPath id="type-third"><rect class="mask third" x="34" y="137" width="0" height="34" style="--chars:26;--span:344.50px;animation-delay:8s"/></clipPath>
     <clipPath id="type-fourth"><rect class="mask fourth" x="34" y="137" width="0" height="34" style="--chars:20;--span:265.00px;animation-delay:12s"/></clipPath>
+    <clipPath id="type-fifth"><rect class="mask fifth" x="34" y="137" width="0" height="34" style="--chars:21;--span:278.25px;animation-delay:16s"/></clipPath>
   </defs>
   <rect width="900" height="196" rx="15" fill="#1d1814"/>
   <path d="M1 42h898" stroke="#493f35"/>
@@ -36,6 +37,7 @@
       <text clip-path="url(#type-second)" x="34" y="163">Applied AI developer</text>
       <text clip-path="url(#type-third)" x="34" y="163">Cloud and DevOps developer</text>
       <text clip-path="url(#type-fourth)" x="34" y="163">Automation developer</text>
+      <text clip-path="url(#type-fifth)" x="34" y="163">Open-source developer</text>
     </g>
   </g>
 </svg>

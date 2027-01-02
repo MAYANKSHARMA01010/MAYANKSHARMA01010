@@ -1,4 +1,4 @@
-![Mayank Sharma — full stack, cloud infrastructure, automation, and applied AI](assets/terminal-header.svg?v=original-colors)
+![Mayank Sharma — full stack, cloud infrastructure, automation, applied AI, and open source](assets/terminal-header.svg?v=open-source-role)
 
 I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton School of Technology and Rishihood University. I build full-stack products, deploy cloud infrastructure, automate workflows, and develop applied ML systems.
 
