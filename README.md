@@ -164,10 +164,16 @@
 
 ## Open-source contributions
 
+<details>
+<summary><strong>Meshery · Layer5 · Kanvas · Blowhorn</strong></summary>
+
 - **Meshery** · UI fixes, design documentation, website improvements, schema work, and adapter documentation. [Core](https://github.com/meshery/meshery/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Website](https://github.com/meshery/meshery.io/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Schemas](https://github.com/meshery/schemas/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Linkerd adapter](https://github.com/meshery-extensions/meshery-linkerd/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
 - **Layer5** · Website and documentation improvements, Sistent UI components, and community tooling. [Website](https://github.com/layer5io/layer5/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Documentation](https://github.com/layer5io/docs/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Sistent design system](https://github.com/layer5io/sistent/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Meshery Performance Action](https://github.com/layer5io/meshery-performance-action/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Community repository](https://github.com/layer5io/.github/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
 - **Kanvas** · Website animation and image performance work, plus an open Docker extension PR for flushing event streams. [Website](https://github.com/meshery-extensions/kanvas-site/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Docker extension](https://github.com/layer5io/kanvas-docker-extension/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
 - **Blowhorn** · Added Blowhorn to the community’s Help Wanted search in [Layer5’s community repository](https://github.com/layer5io/.github/pull/62) and the [Meshery Performance Action](https://github.com/layer5io/meshery-performance-action/pull/113).
+
+</details>
+
 - **Issues filed** · [Meshery](https://github.com/meshery/meshery/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010) · [Layer5 and Kanvas](https://github.com/layer5io/layer5/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010) · [Sistent](https://github.com/layer5io/sistent/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010).
 - **Magma Core** · Linux Foundation LFX mentee.
 - **JupyterLab** · [Pull requests](https://github.com/jupyterlab/jupyterlab/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010).
@@ -176,5 +182,5 @@
 
 - **KraftlyWebStudio** · Freelance development, client-facing web apps, CMS integrations, and deployment.
 - **Plugseal Innovation Services** · Software Developer Intern (React, REST APIs).
-- **Newton School of Technology × Rishihood University** · B.Tech in Computer Science, specializing in Artificial Intelligence and Machine Learning, 2024–2028.
+- **Newton School of Technology × Rishihood University** · B.Tech Computer Science (AI & ML), 2024–2028.
 - **WorldQuant BRAIN** · Research consultant and Challenge Gold, October 2026.
