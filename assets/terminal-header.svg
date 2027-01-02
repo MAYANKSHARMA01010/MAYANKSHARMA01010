@@ -32,7 +32,6 @@
     <text x="33" y="79" fill="#e5e5e5" font-size="16">$ whoami</text>
     <text x="33" y="124" fill="#f5f5f5" font-size="38" font-weight="bold">Mayank Sharma</text>
     <rect class="cursor" x="350" y="94" width="13" height="35" rx="2" fill="#e5e5e5"/>
-    <text x="34" y="152" fill="#f5f5f5" font-size="19">Open-source developer</text>
     <g font-size="22" fill="#e5e5e5">
       <text clip-path="url(#type-first)" x="34" y="187">Full-stack developer</text>
       <text clip-path="url(#type-second)" x="34" y="187">Applied AI developer</text>
