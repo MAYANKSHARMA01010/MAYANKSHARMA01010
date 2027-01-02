@@ -1,8 +1,16 @@
-![Mayank Sharma — full stack, cloud infrastructure, automation, applied AI, and open source](assets/terminal-header.svg?v=inline-outline)
+<p align="center">
+<img src="assets/terminal-header.svg?v=inline-outline" alt="Mayank Sharma — full stack, cloud infrastructure, automation, applied AI, and open source">
+</p>
 
-I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton School of Technology and Rishihood University. I build full-stack products, deploy cloud infrastructure, automate workflows, and develop applied ML systems.
+<p align="center">I’m Mayank Sharma, a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning. I build full-stack products, deploy cloud infrastructure, automate workflows, and contribute to open source.</p>
 
-[![Portfolio](assets/navigation/portfolio.svg?v=inline-outline)](https://mayank-sharma-personal-portfolio.vercel.app/) [![LinkedIn](assets/navigation/linkedin.svg?v=inline-outline)](https://www.linkedin.com/in/mayanksharma3369/) [![Projects](assets/navigation/projects.svg?v=inline-outline)](PROJECTS.md) [![GitHub activity](assets/navigation/github.svg?v=inline-outline)](#github-activity) [![Coding platforms](assets/navigation/coding.svg?v=inline-outline)](#coding-platforms)
+<p align="center">
+<a href="https://mayank-sharma-personal-portfolio.vercel.app/"><img src="assets/navigation/portfolio.svg?v=inline-outline" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/mayanksharma3369/"><img src="assets/navigation/linkedin.svg?v=inline-outline" alt="LinkedIn"></a>
+<a href="PROJECTS.md"><img src="assets/navigation/projects.svg?v=inline-outline" alt="Projects"></a>
+<a href="#github-activity"><img src="assets/navigation/github.svg?v=inline-outline" alt="GitHub activity"></a>
+<a href="#coding-platforms"><img src="assets/navigation/coding.svg?v=inline-outline" alt="Coding platforms"></a>
+</p>
 
 <p align="center">
 <img src="assets/hologram.gif?v=original-colors" width="246" alt="Animated terminal portrait illustration">
@@ -12,9 +20,13 @@ I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton
 
 ## GitHub activity
 
-[![Weekly contribution line chart. Open the interactive chart](assets/activity-line.svg?v=inline-outline)](https://mayanksharma01010.github.io/MAYANKSHARMA01010/)
+<p align="center">
+<a href="https://mayanksharma01010.github.io/MAYANKSHARMA01010/"><img src="assets/activity-line.svg?v=inline-outline" alt="Weekly contribution line chart. Open the interactive chart"></a>
+</p>
 
-![Pull request and issue breakdown: 93 merged PRs, 7 open PRs, 26 closed unmerged PRs, 62 closed issues, 2 open issues, and 12 PRs reviewed](assets/workflow.svg?v=inline-outline)
+<p align="center">
+<img src="assets/workflow.svg?v=inline-outline" alt="Pull request and issue breakdown: 93 merged PRs, 7 open PRs, 26 closed unmerged PRs, 62 closed issues, 2 open issues, and 12 PRs reviewed">
+</p>
 
 <p align="center">
 <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3AMAYANKSHARMA01010+is%3Apublic&amp;type=pullrequests" title="Open pull requests"><img src="assets/navigation/open-pull-requests.svg?v=inline-outline" alt="Open pull requests" title="Open pull requests"></a>
@@ -38,9 +50,11 @@ I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton
 
 ## Coding platforms
 
-[![LeetCode: 264 solved](assets/leetcode.svg?v=inline-outline)](https://leetcode.com/u/2Qd84hR3lZ/)
-[![CodeChef: 501 solved](assets/codechef.svg?v=inline-outline)](https://www.codechef.com/users/tiku_badmosh)
-[![Codeforces: 916 rating](assets/codeforces.svg?v=inline-outline)](https://codeforces.com/profile/tiku_badmosh)
+<p align="center">
+<a href="https://leetcode.com/u/2Qd84hR3lZ/"><img src="assets/leetcode.svg?v=inline-outline" alt="LeetCode: 264 solved"></a>
+<a href="https://www.codechef.com/users/tiku_badmosh"><img src="assets/codechef.svg?v=inline-outline" alt="CodeChef: 501 solved"></a>
+<a href="https://codeforces.com/profile/tiku_badmosh"><img src="assets/codeforces.svg?v=inline-outline" alt="Codeforces: 916 rating"></a>
+</p>
 
 <p align="center">
 <a href="https://www.hackerrank.com/profile/sharmamayank0101" title="HackerRank"><img src="assets/navigation/hackerrank.svg?v=inline-outline" alt="HackerRank" title="HackerRank"></a>
@@ -49,8 +63,6 @@ I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton
 </p>
 
 ## Stack
-
-[View skill names](https://mayanksharma01010.github.io/MAYANKSHARMA01010/skills.html)
 
 <p align="center">
 <a href="https://mayanksharma01010.github.io/MAYANKSHARMA01010/skills.html#python" title="Python"><img src="assets/stack/python.svg?v=neutral-theme" width="36" height="36" alt="Python" title="Python"></a>
@@ -150,17 +162,19 @@ I’m Mayank Sharma, an undergraduate studying Artificial Intelligence at Newton
 <a href="https://mayanksharma01010.github.io/MAYANKSHARMA01010/skills.html#computer-networks" title="computer networks"><img src="assets/stack/computer-networks.svg?v=neutral-theme" width="36" height="36" alt="computer networks" title="computer networks"></a>
 </p>
 
-## Open source and team projects
+## Open-source contributions
 
+- **Meshery** · UI fixes, design documentation, website improvements, schema work, and adapter documentation. [Core](https://github.com/meshery/meshery/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Website](https://github.com/meshery/meshery.io/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Schemas](https://github.com/meshery/schemas/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Linkerd adapter](https://github.com/meshery-extensions/meshery-linkerd/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
+- **Layer5** · Website and documentation improvements, Sistent UI components, and community tooling. [Website](https://github.com/layer5io/layer5/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Documentation](https://github.com/layer5io/docs/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Sistent design system](https://github.com/layer5io/sistent/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Meshery Performance Action](https://github.com/layer5io/meshery-performance-action/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Community repository](https://github.com/layer5io/.github/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
+- **Kanvas** · Website animation and image performance work, plus an open Docker extension PR for flushing event streams. [Website](https://github.com/meshery-extensions/kanvas-site/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010) · [Docker extension](https://github.com/layer5io/kanvas-docker-extension/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010)
+- **Blowhorn** · Added Blowhorn to the community’s Help Wanted search in [Layer5’s community repository](https://github.com/layer5io/.github/pull/62) and the [Meshery Performance Action](https://github.com/layer5io/meshery-performance-action/pull/113).
+- **Issues filed** · [Meshery](https://github.com/meshery/meshery/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010) · [Layer5 and Kanvas](https://github.com/layer5io/layer5/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010) · [Sistent](https://github.com/layer5io/sistent/issues?q=is%3Aissue%20author%3AMAYANKSHARMA01010).
 - **Magma Core** · Linux Foundation LFX mentee.
-- **Meshery and Layer5** · [Meshery contribution](https://github.com/meshery/meshery/pull/21823) and [Sistent contribution](https://github.com/layer5io/sistent/pull/1957).
-- **JupyterLab** · [Merged contribution](https://github.com/jupyterlab/jupyterlab/pull/20603).
-- **Systolic Array Matrix Multiplication Accelerator** · [Contributed Verilog RTL and a unit testbench](https://github.com/Amansoni045/systolic-array-matrix-multiplication-accelerator/pull/1).
-- **Fortschritt Healthcare** · [Contributed code quality fixes](https://github.com/fortschritthealthcareltd/fortschritthealthcareltd/pull/33) to the [team website](https://www.fortschritthealthcareltd.com/).
+- **JupyterLab** · [Pull requests](https://github.com/jupyterlab/jupyterlab/pulls?q=is%3Apr%20author%3AMAYANKSHARMA01010).
 
 ## Experience and education
 
 - **KraftlyWebStudio** · Freelance development, client-facing web apps, CMS integrations, and deployment.
-- **Plugseal Innovation Services** · Software developer intern working on React, REST APIs, e-commerce workflows, and third-party integrations.
-- **Newton School of Technology × Rishihood University** · B.Tech in Artificial Intelligence, 2024–2028.
+- **Plugseal Innovation Services** · Software Developer Intern (React, REST APIs).
+- **Newton School of Technology × Rishihood University** · B.Tech in Computer Science, specializing in Artificial Intelligence and Machine Learning, 2024–2028.
 - **WorldQuant BRAIN** · Research consultant and Challenge Gold, October 2026.
