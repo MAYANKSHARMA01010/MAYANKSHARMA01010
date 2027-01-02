@@ -69,7 +69,7 @@ function drawTooltip({ x, y, period }) {
   const cardX = Math.max(5, Math.min(x + 12, width - cardWidth - 5));
   const cardY = y < 65 ? y + 12 : y - 59;
   const group = element("g", { id: "tooltip", "pointer-events": "none", "aria-hidden": "true" });
-  group.append(element("line", { x1: x, x2: x, y1: 34, y2: 190, stroke: "#a29282", "stroke-dasharray": "4 4" }));
+  group.append(element("line", { x1: x, x2: x, y1: 34, y2: 190, stroke: "#8c8c8c", "stroke-dasharray": "4 4" }));
   group.append(element("rect", { x: cardX, y: cardY, width: cardWidth, height: 47, rx: 7, class: "tooltip-bg" }));
   const start = tickFormat.format(new Date(period.start));
   const end = tickFormat.format(new Date(period.end));
